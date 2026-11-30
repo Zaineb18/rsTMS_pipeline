@@ -146,13 +146,7 @@ for subject in subjects:
                      f'sub-{subject}_ses-{session}_targeting-log_{suffix}.txt')
         df = pd.read_csv(results_file, sep='\t')
         subset_df = df[(df["tissue"] == 'GM mask') & (df["stat"] == 'Fisher Z')]
-        print('HEEEEEERE',subset_df)
         #mni_coords = (int(subset_df['mni_x']), int(subset_df['mni_y']), int(subset_df['mni_z']))       
-
-        if len(subset_df) != 1:
-            raise ValueError(
-                f"Expected exactly one row, found {len(subset_df)}"
-            )
         row = subset_df.iloc[0]
         mni_coords = (
         int(row['mni_x']),

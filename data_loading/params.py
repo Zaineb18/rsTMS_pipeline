@@ -29,7 +29,7 @@ if proto=="SCZ":
 elif proto=="MDD":
     DATA_DIR = "/home/team/rsTMS_dataset/anonym_data"
     space = "MNI152NLin2009cAsym"
-    subjects = ['BOUrom']
+    subjects = ['OUVfre']
     sessions = [1]
     RAW_PATH = os.path.join(DATA_DIR, 'rawdata')
     SOURCE_PATH = os.path.join(DATA_DIR, 'sourcedata')
